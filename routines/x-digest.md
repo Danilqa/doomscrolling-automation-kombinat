@@ -24,6 +24,7 @@ Read `README.md` first. It has the links to the tools and the phone tips.
 
 4. Pick the 8 to 12 best posts:
    - Good vibes only: things to try, tools, ideas, opportunities, cool projects, wins. No politics, no bad news, no drama, no insults.
+   - Skip posts that only want followers or replies, like "let's connect" or "drop your link".
    - Several people talking about the same thing is a trend: make it one item.
    - Never use a post of an account marked Protected, and never mention my account, notifications or messages.
 
