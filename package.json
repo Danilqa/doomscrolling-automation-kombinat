@@ -1,0 +1,7 @@
+{
+  "name": "doomscrolling-automation-kombinat",
+  "private": true,
+  "dependencies": {
+    "kombinat": "0.15.3"
+  }
+}
